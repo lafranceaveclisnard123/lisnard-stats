@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:47:22Z",
+  "generatedAt": "2026-12-06T18:31:47Z",
   "username": "la.france.avec.lisnard",
   "stats": {
     "followers": 698,
@@ -204,5 +204,7 @@
     "7708384816734997793",
     "7707193620780158241",
     "7705827798195227937"
-  ]
+  ],
+  "weekStart": "2026-12-01",
+  "weekBaseline": 102
 }
